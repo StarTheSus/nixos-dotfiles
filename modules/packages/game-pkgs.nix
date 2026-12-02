@@ -47,6 +47,8 @@
     winetricks
     protonplus
     mangohud
+    lsfg-vk
+    lsfg-vk-ui
     heroic
     (heroic.override {
       extraPkgs = pkgs: [
