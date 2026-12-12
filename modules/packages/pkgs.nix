@@ -87,8 +87,7 @@
     eza
     btop
     iotop
-    nvtopPackages.nvidia
-    nvtopPackages.intel
+    nvtop
     intel-gpu-tools
     delta
     bbe
