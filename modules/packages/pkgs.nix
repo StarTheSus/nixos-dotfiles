@@ -46,6 +46,7 @@
     equibop
     telegram-desktop
     signal-desktop
+    openvpn
     qbittorrent
     vivaldi
     heroic
