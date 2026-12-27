@@ -10,6 +10,7 @@
         # pkgs.icu
         # pkgs.libxcrypt-legacy
         # pkgs.python312
+        pkgs.libdecor # For goo engine (blender fork)
       ];
     };
   };
